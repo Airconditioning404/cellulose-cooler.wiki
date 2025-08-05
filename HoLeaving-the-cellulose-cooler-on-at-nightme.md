@@ -1,5 +1,5 @@
 
-
+![کولر سلولزی هوشمند](https://majmue.com/images/Smart-cellulose-cooler27.jpg)
 
 
 In this article, we explain the use of a cellulose cooler running throughout the night, and the content is written in Persian.
